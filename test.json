@@ -1,11 +1,11 @@
 {
-  "version": "0.2.13",
-  "notes": "Drift 0.2.13",
-  "pub_date": "2026-11-25T00:30:47.192Z",
+  "version": "0.2.14",
+  "notes": "Ready for Syncthing (sync-safe saves and conflict copies), Version history, heading links and page embeds, link preview on hover, page outline, more database views, Links panel, merge and split pages, diagrams from text, slides, PDF viewer, and drift:// links from other apps.",
+  "pub_date": "2026-11-30T22:01:29.918Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY240aittN2MzQXcxSnpoeGxtZ25NKzhwb21OY1RYTDROeGZXbUlPWW1aSFQvL0JIT25FVXkwTzBZOFp1MDdaYlVldEppdVFlQlYrRk1oUlhQU3NvUFpyQW9DUlBzUkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTY2NjQ2CWZpbGU6RHJpZnRfMC4yLjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTMKRVJRWW9RdEsyRU0vaGp3NzhVc0RyL2xTY09GTFkyYXpoaEZEd3Fma0t3aENwOWVVV01WWjZVMUhCN0RxVzFwR2NGRUlKM1NQQUJmcGZxMFFXZDROQlE9PQo=",
-      "url": "https://github.com/TallTeezSteez/drift-releases/releases/download/v0.2.13/Drift-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY240aittN2MzQTBDcTE3RFBTbk9WTzZBdm5PTkVyZVR1Q3lnaGl4SXc5Qi9zZmhTNDE0dDNhbTFzakFYanNsWkJ1ZURJUXlTL1Q3VzNQQms3eHlISk9wMGp5NEYrREFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDc2MDg5CWZpbGU6RHJpZnRfMC4yLjE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTQKUk1NWko0L2tPQ2ttRmRuMm9FQkRISm96ZXRCMkdseU9qOVp5ekJpb2ptdWJ5ZTRiT041S3RvVnQxVzRRbkRHMkpkNHozNUhaQW5raUl3Uk5aKzBrQ3c9PQo=",
+      "url": "https://github.com/TallTeezSteez/drift-releases/releases/download/v0.2.14/Drift-Setup.exe"
     }
   }
 }
