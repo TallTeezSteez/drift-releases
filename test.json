@@ -1,11 +1,11 @@
 {
-  "version": "0.2.16",
-  "notes": "Drift 0.2.16",
-  "pub_date": "2026-12-01T17:38:39.015Z",
+  "version": "0.2.17",
+  "notes": "Drift 0.2.17",
+  "pub_date": "2026-12-01T18:04:56.573Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY240aittN2MzQXlZTERrQmV4THJnOWJhTjhaM1NKNENnTnY5Y092M1Y4S2MrS3czSjIzS2hKRUc0OXNCNXppQkRMWU5CZjNabHdsOUlocVZyeXlxL3p0WC9ibWNZVlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ2NzE4CWZpbGU6RHJpZnRfMC4yLjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTYKdklBUWJWUWJmL3ZjTURZNnhMQ2lsVXhiZE9FT0haa0lmMVRZOStaaS96c1BUWnRGS2NvQmFETjhIMmlWVG4wd1lQYkFKQjUxd3N2STAxczErcTdSQWc9PQo=",
-      "url": "https://github.com/TallTeezSteez/drift-releases/releases/download/v0.2.16/Drift-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY240aittN2MzQXlpcWNPY1VSdlRHUC8yRGI3VVpUS2FpaGNYVUpkUTlYdzR4Q2VRYUhWRW81ZGVkQTlrWVFyMXoySVNnUGFoVVNCVnd4UWpUUmVDRVVnNFYyYi9iRUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ4Mjk2CWZpbGU6RHJpZnRfMC4yLjE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTcKclZ4NWhzaFBJajlCeFVCaTNKbWlia1ErYVgrWGhFbTkvZk1UaGluZE5CaWFsOHZZRlBBcjQwaEpzRXJSbEpac2hxWWh5V1ladTAyREthS1I4UXZqQUE9PQo=",
+      "url": "https://github.com/TallTeezSteez/drift-releases/releases/download/v0.2.17/Drift-Setup.exe"
     }
   }
 }
